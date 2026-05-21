@@ -1,0 +1,16 @@
+2026-05-21 20:17:50,052 | INFO | Connected to Binance Futures Testnet
+2026-05-21 20:17:50,053 | INFO | Placing MARKET order | Symbol=BTCUSDT | Side=BUY | Quantity=0.001
+2026-05-21 20:23:35,480 | INFO | Connected to Binance Futures Testnet
+2026-05-21 20:23:35,482 | INFO | Placing MARKET order | Symbol=BTCUSDT | Side=BUY | Quantity=0.001
+2026-05-21 20:23:36,424 | INFO | Market order successful | Order ID=13172683892
+2026-05-21 20:24:57,089 | INFO | Connected to Binance Futures Testnet
+2026-05-21 20:24:57,090 | INFO | Placing LIMIT order | Symbol=BTCUSDT | Side=SELL | Quantity=0.001 | Price=95000.0
+2026-05-21 20:24:57,963 | INFO | Limit order successful | Order ID=13172688312
+2026-05-21 22:32:10,428 | INFO | Connected to Binance Futures Testnet
+2026-05-21 22:32:10,430 | INFO | Placing MARKET order | Symbol=BTCUSDT | Side=BUY | Quantity=0.001
+2026-05-21 22:40:35,969 | INFO | Connected to Binance Futures Testnet
+2026-05-21 22:40:35,972 | INFO | Placing MARKET order | Symbol=BTCUSDT | Side=BUY | Quantity=0.001
+2026-05-21 22:40:36,892 | INFO | Market order successful | Order ID=13173144333
+2026-05-21 22:41:51,951 | INFO | Connected to Binance Futures Testnet
+2026-05-21 22:41:51,952 | INFO | Placing LIMIT order | Symbol=BTCUSDT | Side=SELL | Quantity=0.001 | Price=95000.0
+2026-05-21 22:41:52,869 | INFO | Limit order successful | Order ID=13173148906
